@@ -5,7 +5,6 @@
 from columnflow.selection import Selector, SelectionResult, selector
 from columnflow.util import maybe_import
 from columnflow.columnar_util import set_ak_column
-from IPython import embed
 from httcp.util import trigger_object_matching
 
 np = maybe_import("numpy")
@@ -14,7 +13,8 @@ ak = maybe_import("awkward")
 
 <h2>Function: hlt_path_fired</h2>
 
-<p>The <code>hlt_path_fired</code> function processes a dictionary of High-Level Trigger (HLT) conditions to determine which path has fired by storing the related trigger ID. It pads and fills missing values to make arrays broadcastable.</p>
+<p>The <code>hlt_path_fired</code> function processes a dictionary of High-Level Trigger (HLT) conditions to determine which path has fired by storing the related trigger ID.
+It pads and fills missing values to make arrays broadcastable.</p>
 
 <h3>Parameters</h3>
 <ul>
@@ -64,8 +64,7 @@ ak = maybe_import("awkward")
 
 <p>Here's an example of how to use the <code>hlt_path_fired</code> function:</p>
 
-<pre><code>
-trigger_dict = {
+<pre><code>trigger_dict = {
     "hlt_path_1": [[201, 201], [201], []],
     "hlt_path_2": [[202], [], [202]]
 }
@@ -75,7 +74,7 @@ hlt_fired = hlt_path_fired(trigger_dict)
 hlt_fired = ak.Array([202,201],[201],[202])
 
 The HLT paths follow an hierarchy in which the higher is the triggerID the better is the more relevant is the HLT path reletated to it.
-The hierarchy is the following: first Single Object HLT triggers, and then  Cross Object HLT triggers.
+The hierarchy is the following: first Single Object HLT triggers, and then Cross Object HLT triggers.
 </code></pre>
 
 <h2>Function: match_trigobj</h2>
