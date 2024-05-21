@@ -14,7 +14,7 @@ ak = maybe_import("awkward")
 
 <h2>Function: hlt_path_fired</h2>
 
-<p>The <code>hlt_path_fired</code> function processes a dictionary of High-Level Trigger (HLT) conditions to determine if a given path has fired. It pads and fills missing values to make arrays broadcastable.</p>
+<p>The <code>hlt_path_fired</code> function processes a dictionary of High-Level Trigger (HLT) conditions to determine which path has fired bu storing the related trigger ID. It pads and fills missing values to make arrays broadcastable.</p>
 
 <h3>Parameters</h3>
 <ul>
