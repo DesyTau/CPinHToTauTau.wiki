@@ -14,7 +14,7 @@ ak = maybe_import("awkward")
 
 <h2>Function: hlt_path_fired</h2>
 
-<p>The <code>hlt_path_fired</code> function processes a dictionary of High-Level Trigger (HLT) conditions to determine which path has fired bu storing the related trigger ID. It pads and fills missing values to make arrays broadcastable.</p>
+<p>The <code>hlt_path_fired</code> function processes a dictionary of High-Level Trigger (HLT) conditions to determine which path has fired by storing the related trigger ID. It pads and fills missing values to make arrays broadcastable.</p>
 
 <h3>Parameters</h3>
 <ul>
@@ -60,6 +60,24 @@ ak = maybe_import("awkward")
     return HLT_path_fired 
 </code></pre>
 
+<h3>Example Usage</h3>
+
+<p>Here's an example of how to use the <code>hlt_path_fired</code> function:</p>
+
+<pre><code>
+trigger_dict = {
+    "hlt_path_1": [[201, 201], [201], []],
+    "hlt_path_2": [[202], [], [202]]
+}
+
+hlt_fired = hlt_path_fired(trigger_dict)
+
+hlt_fired = ak.Array([202,201],[201],[202])
+
+The HLT paths follow an hierarchy in which the higher is the triggerID the better is the more relevant is the HLT path reletated to it.
+The hierarchy is the following: first Single Object HLT triggers, and then  Cross Object HLT triggers.
+</code></pre>
+
 <h2>Function: match_trigobj</h2>
 
 <p>The <code>match_trigobj</code> function is a decorated selector function that matches trigger objects with events and determines which triggers are fired based on given criteria.</p>
@@ -90,7 +108,7 @@ ak = maybe_import("awkward")
     <li><code>electron_indices</code> (ak.Array): Indices of selected electrons.</li>
     <li><code>muon_indices</code> (ak.Array): Indices of selected muons.</li>
     <li><code>tau_indices</code> (ak.Array): Indices of selected taus.</li>
-    <li><code>domatch</code> (Optional[bool]): A boolean flag indicating whether to perform matching. Default is False.</li>
+    <li><code>domatch</code>: A boolean flag indicating whether to perform matching.</li>
     <li><code>**kwargs</code>: Additional arguments.</li>
 </ul>
 
@@ -210,7 +228,8 @@ ak = maybe_import("awkward")
     events["single_muon_triggered"]     = single_muon_triggered
     events["cross_muon_triggered"]      = cross_muon_triggered
     events["cross_tau_triggered"]       = cross_tau_triggered
-    </code></pre>
+
+</code></pre>
 
 </body>
 </html>
