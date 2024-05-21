@@ -1,10 +1,3 @@
-</head>
-<body>
-
-<h1>Exemplary Selection Methods Documentation</h1>
-
-<p>This documentation provides an overview and detailed explanation of the exemplary selection methods used for processing and analyzing data in high-energy physics experiments.</p>
-
 <h2>Imports</h2>
 
 <p>The script imports various modules and functions for array manipulation and data processing:</p>
