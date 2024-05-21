@@ -18,7 +18,7 @@ ak = maybe_import("awkward")
 
 <h3>Parameters</h3>
 <ul>
-    <li><code>dictionary</code> (dict): A dictionary where keys are trigger names and values are lists of trigger results.</li>
+    <li><code>dictionary</code> (dict): A dictionary where keys are trigger names and values are lists of trigger IDs.</li>
 </ul>
 
 <h3>Returns</h3>
