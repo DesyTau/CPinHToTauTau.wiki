@@ -5,7 +5,7 @@
 
 2. From your workspace do:
 ```bash
-git clone https://github.com/your_babushka_username/CPinHToTauTau.git
+git clone https://github.com/jmalvaso/CPinHToTauTau.git
 ```
 3. Go inside CPinHTauTau repository
 ```bash
@@ -21,7 +21,7 @@ cd CPinHToTauTau/modules/cmsdb
 git remote remove origin
 git remote add desytau https://github.com/DesyTau/cmsdb.git (common repository)
 git remote add upstream https://github.com/uhh-cms/cmsdb.git (original repository)
-git remote add origin git@github.com:your_babushka_username/cmsdb.git (your personal repository)
+git remote add origin git@github.com:jmalvaso/cmsdb.git (your personal repository)
 ```
 5. Check if everiything is in place by:
 ```bash
