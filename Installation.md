@@ -41,6 +41,7 @@ upstream        https://github.com/uhh-cms/cmsdb.git (push)
 git pull desytau master
 ```
 You will may encounter some conflicts between DesyTau/cmsdb and uhh-cms/cmsdb that need to be resolved each time you pull... it is what it is!
+
 7. Everything should be in a good shape now, go back to your local CPinHToTauTau repository:
  ```bash
 cd ../..
