@@ -5,7 +5,7 @@
 
 2. From your workspace do:
 ```bash
-git clone https://github.com/jmalvaso/CPinHToTauTau.git
+git clone <link_to_your_forked_repo> e.g. git@github.com:jmalvaso/cmsdb.git [without <>]
 ```
 3. Go inside `CPinHTauTau` repository
 ```bash
@@ -26,7 +26,7 @@ git remote add upstream https://github.com/uhh-cms/cmsdb.git
 ```
 else, in addition, inside `CPinHToTauTau/modules/cmsdb`, do
 ```bash
-git remote add origin <link_to_your_forked_repo> e.g. git@github.com:jmalvaso/cmsdb.git [without <>]
+git remote add origin <link_to_your_forked_repo>
 ```
 5. Check if everything is in place by:
 ```bash
